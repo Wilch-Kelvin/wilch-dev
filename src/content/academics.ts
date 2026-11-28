@@ -17,7 +17,7 @@ export const milestones: readonly Milestone[] = [
   {
     state: 'done',
     title: 'Transferred to USM',
-    detail: 'B.S. in Computer Science with a minor in Cybersecurity',
+    detail: 'B.S. in Computer Science',
   },
   {
     state: 'now',
@@ -32,7 +32,7 @@ export const milestones: readonly Milestone[] = [
       ],
     },
   },
-  { state: 'next', title: 'B.S. Computer Science', detail: 'Cybersecurity minor. Graduating' },
+  { state: 'next', title: 'B.S. Computer Science', detail: 'Graduating' },
 ];
 
 export const milestoneLabels = {
