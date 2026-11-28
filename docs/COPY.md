@@ -26,7 +26,7 @@ into **Change to**.
 | ID | Current | Change to |
 |---|---|---|
 | hero.title | Hi, I'm Kelvin. | |
-| hero.body | I study Computer Science at the University of Southern Maine with a minor in Cybersecurity. I enjoy WebDev, Agentic Engineering, and I'm working my way toward DevOps and security. | |
+| hero.body | I study Computer Science at the University of Southern Maine. I enjoy WebDev, Agentic Engineering, and I'm working my way toward DevOps and security. | |
 | hero.cta1 | Curious | |
 | hero.cta2 | Resume | |
 | hero.seeking (new, B3) | | Seeking internships in software engineering, DevOps and security. ⚠ add season + year |
@@ -74,9 +74,9 @@ rest of the text behind a "More" button (review M1). The words are unchanged.
 | acad.title | The Journey | |
 | acad.body | Persuing a Bachelors Degree in University of Southern Maine. Here's where things stand. | Pursuing a Bachelor's degree at the University of Southern Maine. Here's where things stand. (spelling fixed) |
 | acad.1 | Done · Associate Degree · Southern Maine Community College | |
-| acad.2 | Done · Transferred to USM · B.S. in Computer Science with a minor in Cybersecurity | |
+| acad.2 | Done · Transferred to USM · B.S. in Computer Science | |
 | acad.3 | Now · Fall 2026 · COS 322 Foundations of Machine Learning, ITT 451 Cyber Laws, Policies and Ethics, ITT 272 Networking I, MAT 295 Linear Algebra | Term heading and courses come from data (`academics.ts`), review m7 |
-| acad.4 ⚠ | Next · B.S. Computer Science · Cybersecurity minor. Graduating [Dec 17th 2027] | Next · B.S. Computer Science · Cybersecurity minor. Graduating Dec 17, 2027 |
+| acad.4 ⚠ | Next · B.S. Computer Science · Graduating [Dec 17th 2027] | Next · B.S. Computer Science · Graduating Dec 17, 2027 |
 
 ## 03 Resume
 

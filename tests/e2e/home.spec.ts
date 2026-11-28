@@ -231,7 +231,7 @@ test('unknown pages get the friendly 404 with a way home', async ({ page }) => {
 
 test('metadata: title, description, OG image, sitemap and robots', async ({ page, request }) => {
   await page.goto('/');
-  await expect(page).toHaveTitle('Kelvin Wilch | Computer Science and Cybersecurity student');
+  await expect(page).toHaveTitle('Kelvin Wilch | Computer Science student');
   await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /Kelvin Wilch/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://wilch.dev/');
   const og = await page.locator('meta[property="og:image"]').getAttribute('content');

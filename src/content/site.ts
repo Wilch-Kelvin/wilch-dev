@@ -6,15 +6,15 @@ import type { ExternalLink, NavItem } from './schema';
 export const person = {
   firstName: 'Kelvin',
   fullName: 'Kelvin Wilch',
-  role: 'Computer Science and Cybersecurity student',
+  role: 'Computer Science student',
   school: 'University of Southern Maine',
 } as const;
 
 export const meta = {
-  title: 'Kelvin Wilch | Computer Science and Cybersecurity student',
+  title: 'Kelvin Wilch | Computer Science student',
   description:
-    'Kelvin Wilch studies Computer Science with a Cybersecurity minor at the University of Southern Maine. Projects in web, browser extensions, iOS and agentic engineering.',
-  ogAlt: 'Kelvin Wilch, Computer Science and Cybersecurity student',
+    'Kelvin Wilch studies Computer Science at the University of Southern Maine. Projects in web, browser extensions, iOS and agentic engineering.',
+  ogAlt: 'Kelvin Wilch, Computer Science student',
 } as const;
 
 export const nav = {
@@ -40,7 +40,7 @@ export const nav = {
 export const hero = {
   greeting: "Hi, I'm",
   name: 'Kelvin.',
-  body: "I study Computer Science at the University of Southern Maine with a minor in Cybersecurity. I enjoy WebDev, Agentic Engineering, and I'm working my way toward DevOps and security.",
+  body: "I study Computer Science at the University of Southern Maine. I enjoy WebDev, Agentic Engineering, and I'm working my way toward DevOps and security.",
   primaryCta: { label: 'Curious', target: 'projects' } satisfies NavItem,
   secondaryCta: { label: 'Resume', target: 'resume' } satisfies NavItem,
   /** Glass name tag over the hero art (decorative; the name is also in <title>). */

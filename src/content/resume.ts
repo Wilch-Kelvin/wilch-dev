@@ -45,7 +45,7 @@ export type ResumeReturnReason = keyof typeof resumeGate.returned;
 export const education: readonly Education[] = [
   {
     degree: 'B.S. Computer Science',
-    school: 'University of Southern Maine · Minor in Cybersecurity',
+    school: 'University of Southern Maine',
     status: 'In progress',
   },
   { degree: 'Associate Degree', school: 'Southern Maine Community College', status: 'Completed' },
