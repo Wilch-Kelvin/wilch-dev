@@ -21,3 +21,5 @@ assets/profile/
 # Raw demo recordings and their web copies. The public copies live on
 # Vercel Blob; see scripts/upload-videos.ts.
 assets/videos/
+CLAUDE.md
+Agent.md
